@@ -20,14 +20,7 @@ class MapaRotacao extends Entidade
         $this->temporada = $temporada;
         $this->emRotacao = $emRotacao;
     }
-
-    public function getNome(): string { return $this->nome; }
-    public function getTemporada(): string { return $this->temporada; }
-    public function getEmRotacao(): bool { return $this->emRotacao; }
-
-    public function setNome(string $nome): void { $this->nome = $nome; }
-    public function setTemporada(string $temporada): void { $this->temporada = $temporada; }
-    public function setEmRotacao(bool $emRotacao): void { $this->emRotacao = $emRotacao; }
+    //getter e setters
 
     public function apresentar(): string
     {
