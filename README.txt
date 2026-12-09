@@ -14,5 +14,5 @@ a interface CrudDAOInterface.
 MENU
 
 1 a 4 - Operações CRUD de agentes.
-5 a 8 - Operações CRUD de mapas.
+5 a 9 - Operações CRUD de mapas.
 0 - Sair.
